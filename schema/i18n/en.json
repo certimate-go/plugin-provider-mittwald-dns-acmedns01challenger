@@ -1,0 +1,6 @@
+{
+  "plugin.mittwald-dns.name": "Mittwald",
+  "plugin.mittwald-dns.description": "ACME DNS-01 via Mittwald.",
+  "plugin.mittwald-dns.access.token": "API token",
+  "plugin.mittwald-dns.config.httpTimeout": "API request timeout in seconds"
+}
